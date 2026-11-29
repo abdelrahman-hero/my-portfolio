@@ -19,6 +19,26 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:
 .links a:hover{color:var(--txt)}
 .links .lang{border:1px solid var(--line);border-radius:999px;padding:6px 14px;min-height:36px;color:var(--txt)}
 .hero{display:grid;gap:28px;padding:44px 0 28px;align-items:center}
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My portfolio</title>
+<meta name="description" content="Graphic designer portfolio: logos, posters and print design.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b12;--card:#14141f;--line:#262636;--txt:#f2f2f7;--dim:#9a9ab0;--p:#ec4899;--c:#22d3ee}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:'Tajawal',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.7;overflow-x:hidden}
+.glow{position:fixed;width:420px;height:420px;border-radius:50%;filter:blur(110px);opacity:.28;pointer-events:none;z-index:0}
+.g1{background:var(--p);top:-120px;inset-inline-end:-140px}.g2{background:var(--c);bottom:-160px;inset-inline-start:-160px;opacity:.2}
+.wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 20px}
+nav.top{position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);background:rgba(11,11,18,.75);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:60px}
+.brand{font-weight:800;font-size:18px;background:linear-gradient(90deg,var(--c),var(--p));-webkit-background-clip:text;background-clip:text;color:transparent}
+.links{display:flex;gap:2px;align-items:center;flex-wrap:wrap}
+.links a,.links button{color:var(--dim);text-decoration:none;font:inherit;font-size:14px;padding:10px;background:none;border:0;cursor:pointer;min-height:44px}
+.links a:hover{color:var(--txt)}
+.links .lang{border:1px solid var(--line);border-radius:999px;padding:6px 14px;min-height:36px;color:var(--txt)}
+.hero{display:grid;gap:28px;padding:44px 0 28px;align-items:center}
 .tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:13px;color:var(--c);margin:0 0 14px}
 h1{font-size:40px;line-height:1.15;margin:0 0 10px;font-weight:800}
 .grad{background:linear-gradient(90deg,var(--c),var(--p));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -90,12 +110,12 @@ footer{margin-top:44px;padding:20px 0 28px;border-top:1px solid var(--line);colo
 <header class="hero"><div>
 <span class="tag" data-i="tag"></span>
 <h1 class="grad" data-i="name"></h1><p class="role" data-i="role"></p><p class="lead" data-i="lead"></p>
-<div class="cta"><a class="btn main" href="#works" data-i="cta1"></a><a class="btn" id="cv1" href="cv-ar.pdf" download data-i="cta2"></a></div></div>
-<div class="portrait"><img src="me.jpg" alt=""></div></header>
+<div class="cta"><a class="btn main" href="#works" data-i="cta1"></a><a class="btn" id="cv1" href="2-cv-ar.pdf" download data-i="cta2"></a></div></div>
+<div class="portrait"><img src="5-me.jpg" alt=""></div></header>
 <div class="stats"><div class="stat"><b class="grad" data-i="s1"></b><span data-i="s1l"></span></div><div class="stat"><b class="grad" data-i="s2"></b><span data-i="s2l"></span></div><div class="stat"><b class="grad" data-i="s3"></b><span data-i="s3l"></span></div></div>
 <section id="works"><p class="k" data-i="works_k"></p><h2 data-i="works_h"></h2><p class="sub" data-i="works_p"></p>
 <div class="filters"><button type="button" class="chip on" data-f="all" data-i="f_all"></button><button type="button" class="chip" data-f="logos" data-i="f_logos"></button><button type="button" class="chip" data-f="posters" data-i="f_posters"></button><button type="button" class="chip" data-f="print" data-i="f_print"></button><button type="button" class="chip" data-f="clients" data-i="f_clients"></button></div>
-<div class="grid"><figure class="card" data-cat="logos"><button type="button" class="zoom" data-src="logos.jpg"><img src="logos.jpg" alt="" loading="lazy" data-alti="w_logos"></button><figcaption data-i="w_logos"></figcaption></figure><figure class="card" data-cat="posters"><button type="button" class="zoom" data-src="posters-1.jpg"><img src="posters-1.jpg" alt="" loading="lazy" data-alti="w_posters1"></button><figcaption data-i="w_posters1"></figcaption></figure><figure class="card" data-cat="posters"><button type="button" class="zoom" data-src="posters-2.jpg"><img src="posters-2.jpg" alt="" loading="lazy" data-alti="w_posters2"></button><figcaption data-i="w_posters2"></figcaption></figure><figure class="card" data-cat="posters"><button type="button" class="zoom" data-src="posters-3.jpg"><img src="posters-3.jpg" alt="" loading="lazy" data-alti="w_posters3"></button><figcaption data-i="w_posters3"></figcaption></figure><figure class="card" data-cat="posters"><button type="button" class="zoom" data-src="posters-4.jpg"><img src="posters-4.jpg" alt="" loading="lazy" data-alti="w_posters4"></button><figcaption data-i="w_posters4"></figcaption></figure><figure class="card" data-cat="print"><button type="button" class="zoom" data-src="printing.jpg"><img src="printing.jpg" alt="" loading="lazy" data-alti="w_print"></button><figcaption data-i="w_print"></figcaption></figure><figure class="card" data-cat="clients"><button type="button" class="zoom" data-src="clients.jpg"><img src="clients.jpg" alt="" loading="lazy" data-alti="w_clients"></button><figcaption data-i="w_clients"></figcaption></figure></div></section>
+<div class="grid"><figure class="card" data-cat="logos"><button type="button" class="zoom" data-src="4-logos.jpg"><img src="4-logos.jpg" alt="" loading="lazy" data-alti="w_logos"></button><figcaption data-i="w_logos"></figcaption></figure><figure class="card" data-cat="posters"><button type="button" class="zoom" data-src="6-posters-1.jpg"><img src="6-posters-1.jpg" alt="" loading="lazy" data-alti="w_posters1"></button><figcaption data-i="w_posters1"></figcaption></figure><figure class="card" data-cat="posters"><button type="button" class="zoom" data-src="7-posters-2.jpg"><img src="7-posters-2.jpg" alt="" loading="lazy" data-alti="w_posters2"></button><figcaption data-i="w_posters2"></figcaption></figure><figure class="card" data-cat="posters"><button type="button" class="zoom" data-src="8-posters-3.jpg"><img src="8-posters-3.jpg" alt="" loading="lazy" data-alti="w_posters3"></button><figcaption data-i="w_posters3"></figcaption></figure><figure class="card" data-cat="posters"><button type="button" class="zoom" data-src="9-posters-4.jpg"><img src="9-posters-4.jpg" alt="" loading="lazy" data-alti="w_posters4"></button><figcaption data-i="w_posters4"></figcaption></figure><figure class="card" data-cat="print"><button type="button" class="zoom" data-src="10-printing.jpg"><img src="10-printing.jpg" alt="" loading="lazy" data-alti="w_print"></button><figcaption data-i="w_print"></figcaption></figure><figure class="card" data-cat="clients"><button type="button" class="zoom" data-src="11-clients.jpg"><img src="11-clients.jpg" alt="" loading="lazy" data-alti="w_clients"></button><figcaption data-i="w_clients"></figcaption></figure></div></section>
 <section id="services"><p class="k" data-i="sv_k"></p><h2 data-i="sv_h"></h2>
 <div class="svc"><div><h3 data-i="sv1"></h3><p data-i="sv1p"></p></div><div><h3 data-i="sv2"></h3><p data-i="sv2p"></p></div><div><h3 data-i="sv3"></h3><p data-i="sv3p"></p></div><div><h3 data-i="sv4"></h3><p data-i="sv4p"></p></div></div></section>
 <section id="about"><p class="k" data-i="ab_k"></p><h2 data-i="ab_h"></h2><p class="txt" data-i="ab_p"></p>
@@ -106,7 +126,7 @@ footer{margin-top:44px;padding:20px 0 28px;border-top:1px solid var(--line);colo
 <a class="row" href="https://www.facebook.com/Rastabdo" target="_blank" rel="noopener"><small data-i="ct_fb"></small><b>facebook.com/Rastabdo</b></a>
 <a class="row" href="https://www.linkedin.com/in/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86-%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%AF%D9%8A%D9%86-%D8%B9%D9%85%D8%B1-34b02b44a/" target="_blank" rel="noopener"><small data-i="ct_li"></small><b>linkedin.com/in/abdelrahman</b></a>
 <a class="row" href="mailto:abdelrhmansalah.info@gmail.com"><small data-i="ct_mail"></small><b>abdelrhmansalah.info@gmail.com</b></a>
-<a class="btn main" id="cv2" href="cv-ar.pdf" download data-i="ct_cv"></a></div></section>
+<a class="btn main" id="cv2" href="2-cv-ar.pdf" download data-i="ct_cv"></a></div></section>
 </main>
 <footer><div class="wrap" data-i="foot"></div></footer>
 <div class="lb" id="lb"><button type="button" id="lbx" data-i="close"></button><img id="lbi" alt=""></div>
@@ -117,7 +137,7 @@ function apply(){var d=T[cur];document.documentElement.lang=cur;document.documen
 document.querySelectorAll('[data-i]').forEach(function(e){e.textContent=d[e.dataset.i]});
 document.querySelectorAll('[data-alti]').forEach(function(e){e.alt=d[e.dataset.alti]});
 document.getElementById('lang').textContent=d.lang;
-var cv=cur==='ar'?'cv-ar.pdf':'cv-en.pdf';document.getElementById('cv1').href=cv;document.getElementById('cv2').href=cv;
+var cv=cur==='ar'?'2-cv-ar.pdf':'3-cv-en.pdf';document.getElementById('cv1').href=cv;document.getElementById('cv2').href=cv;
 document.getElementById('cv1').setAttribute('download','Abdelrahman_Salah_Eldeen_CV'+(cur==='ar'?'_AR':'')+'.pdf');document.getElementById('cv2').setAttribute('download','Abdelrahman_Salah_Eldeen_CV'+(cur==='ar'?'_AR':'')+'.pdf');}
 document.getElementById('lang').onclick=function(){cur=cur==='ar'?'en':'ar';try{localStorage.setItem('lang',cur)}catch(e){}apply()};
 document.querySelectorAll('.chip').forEach(function(c){c.onclick=function(){document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});c.classList.add('on');var f=c.dataset.f;document.querySelectorAll('.card').forEach(function(k){k.classList.toggle('hide',f!=='all'&&k.dataset.cat!==f)})}});
